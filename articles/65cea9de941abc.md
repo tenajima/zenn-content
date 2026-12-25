@@ -1,9 +1,9 @@
 ---
-title: "Apache Ossie の ossie.yaml を仕様書から読む"
+title: "OSI から名前を変えた気になるあのこ、Apache Ossie について調べる"
 emoji: "📐"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["ossie", "dbt", "semanticlayer", "datamodeling", "llm"]
-published: false
+published: true
 ---
 
 # これは何？
